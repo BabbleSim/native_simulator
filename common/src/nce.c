@@ -89,7 +89,8 @@ void *nce_init(void)
  * Register in this nce instance this CPU's "cpu number".
  * Must be called on an initialized nce status pointer.
  */
-void nce_set_cpu_nbr(void *this_arg, int cpu_nbr) {
+void nce_set_cpu_nbr(void *this_arg, int cpu_nbr)
+{
 	((struct nce_status_t *)this_arg)->cpu_number = cpu_nbr;
 }
 
@@ -99,7 +100,8 @@ void nce_set_cpu_nbr(void *this_arg, int cpu_nbr) {
  * NCE_CPU_NBR_UNKNOWN(-1) if nce_set_cpu_nbr() was never called for the currently running CPU
  * NCE_CPU_NBR_NO_CPU_RUNNING(-2) if no CPU is running
  */
-int nce_get_current_cpu_nbr(void) {
+int nce_get_current_cpu_nbr(void)
+{
 	return nce_current_cpu_nbr;
 }
 
